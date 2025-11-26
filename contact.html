@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Seabreeze Decors</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo"><a href="index.html" style="text-decoration:none; color:#006994;">Seabreeze Decors</a></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="sandart.html">Sand Art</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+        <div class="burger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <h1>Get In Touch</h1>
+        <p>Let's plan your next masterpiece or event together.</p>
+    </header>
+
+    <section class="contact-container">
+        
+        <div class="contact-info">
+            <h3>Seabreeze Decors</h3>
+            <p>We bring creativity to your coast and celebrations.</p>
+            
+            <div class="info-item">
+                <strong>Address:</strong><br>
+                Chennai,<br>
+                India
+            </div>
+
+            <div class="info-item">
+                <strong>Phone:</strong><br>
+                +91 99520 93837
+            </div>
+
+            <div class="info-item">
+                <strong>Email:</strong><br>
+                hello@seabreezedecors.com
+            </div>
+        </div>
+
+        <div class="contact-form-wrapper">
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name" placeholder="John Doe" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Your Email</label>
+                    <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Tell us about your event or idea..." required></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

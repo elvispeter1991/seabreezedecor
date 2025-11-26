@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sand Art Gallery | Seabreeze Decors</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo"><a href="index.html" style="text-decoration:none; color:#006994;">Seabreeze Decors</a></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="events.html" class="active">Events</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="burger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <h1>Our Sand Masterpieces</h1>
+        <p>Turning grains of sand into timeless memories.</p>
+    </header>
+
+    <section class="gallery-container">
+        <div class="gallery-item">
+            <img src="assets/corp_logo_sand.jpg" alt="Sand Castle Detailed" onclick="openModal(this)">
+            <div class="caption">Corporate Logo Art</div>
+        </div>
+        
+        <div class="gallery-item">
+            <img src="assets/wedding_sand_art.jpg" alt="Beach Sculpture" onclick="openModal(this)">
+            <div class="caption">Wedding Proposal</div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="assets/festival_sand_art.jpg" alt="Abstract Sand Art" onclick="openModal(this)">
+            <div class="caption">Festival Decor</div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="assets/brithday_sand_art.jpg" alt="Detailed Carving" onclick="openModal(this)">
+            <div class="caption">Custom Birthday Art</div>
+        </div>
+
+        </section>
+
+    <div id="imageModal" class="modal">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <img class="modal-content" id="img01">
+        <div id="modal-caption"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
